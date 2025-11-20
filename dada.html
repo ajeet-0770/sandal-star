@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="kn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Darshan — Kannada Actor</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#ffb86b;--muted:#9aa4b2}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;background:linear-gradient(180deg,#071021 0%, #071827 60%);color:#e6eef6}
+    .container{max-width:1000px;margin:40px auto;padding:20px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;padding:22px;display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:start;box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    .portrait{border-radius:12px;overflow:hidden;border:4px solid rgba(255,255,255,0.03)}
+    .portrait img{width:100%;height:100%;object-fit:cover;display:block}
+    h1{margin:0 0 6px;font-size:26px;letter-spacing:0.2px}
+    .meta{color:var(--muted);font-size:14px;margin-bottom:12px}
+    .bio{line-height:1.6;color:#cfe6ff}
+    .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+    .tag{background:rgba(255,255,255,0.02);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+    .film-list{margin-top:14px}
+    .film-list li{margin:8px 0}
+    .actions{display:flex;gap:10px;margin-top:18px}
+    .btn{background:linear-gradient(90deg,var(--accent),#ff9a4d);color:#081018;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);padding:10px 14px;border-radius:10px;text-decoration:none}
+
+    /* responsive */
+    @media (max-width:780px){
+      .card{grid-template-columns:1fr}
+      .portrait{height:320px}
+    }
+
+    /* small footer */
+    .footer{max-width:1000px;margin:12px auto;text-align:center;color:var(--muted);font-size:13px}
+
+    /* helpful note visible inside the HTML file (not shown on page) */
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card" role="region" aria-label="Darshan profile">
+      <div>
+        <!--
+          NOTE: For a reliable portrait, replace the src below with a direct image URL
+          (e.g. an image from Wikimedia Commons or a local file like ./darshan.jpg).
+          The example uses a page URL which some hosts won't allow hotlinking.
+        -->
+        <div class="portrait">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Darshan_Thoogudeepa_%281%29.jpg" alt="Actor Darshan"/>
+        </div>
+
+        <div class="tags" style="margin-top:12px">
+          <span class="tag">Kannada Cinema</span>
+          <span class="tag">Actor</span>
+          <span class="tag">Producer</span>
+          <span class="tag">Thoogudeepa</span>
+        </div>
+      </div>
+
+      <main>
+        <header>
+          <h1>Darshan Thoogudeepa (Darshan)</h1>
+          <div class="meta">Born: 16 February 1977 — Mysore, Karnataka • Known for commercial Kannada films</div>
+        </header>
+
+        <section class="bio">
+          <p>Darshan, often credited simply as <strong>Darshan</strong>, is a leading actor and producer in Kannada cinema. He earned fame with films such as <em>Majestic</em>, <em>Kalasipalya</em>, <em>Saarathi</em>, and many more. This simple single-file profile is intended as a starter HTML + CSS page you can expand.</p>
+
+          <div class="actions">
+            <a class="btn" href="#filmography">Filmography</a>
+            <a class="secondary" href="https://en.wikipedia.org/wiki/Darshan_filmography" target="_blank" rel="noopener">Read more</a>
+          </div>
+        </section>
+
+        <section id="filmography" class="film-list">
+          <h2 style="margin-top:18px">Selected films</h2>
+          <ul>
+            <li>Majestic (2002)</li>
+            <li>Kariya (2003)</li>
+            <li>Saarathi (2011)</li>
+            <li>Kurukshetra (2019)</li>
+            <li>Roberrt (2021)</li>
+            <li>Kaatera (2023)</li>
+          </ul>
+        </section>
+
+        <section style="margin-top:18px">
+          <h3>Connect</h3>
+          <p style="color:var(--muted);font-size:14px">Social links are examples — replace with verified accounts.</p>
+          <p style="margin-top:8px">
+            <a class="secondary" href="#">Instagram</a>
+            <a class="secondary" href="#" style="margin-left:8px">Twitter/X</a>
+            <a class="secondary" href="#" style="margin-left:8px">Official site</a>
+          </p>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <div class="footer">This page was generated for demonstration. Replace the portrait with a direct image URL or local file for best results.</div>
+</body>
+</html>
